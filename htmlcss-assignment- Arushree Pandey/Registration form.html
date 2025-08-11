@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="stylereg.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Registration</h2>
+      <form action="Navigation.html" method="get">
+        <label>Name<span style="color: red">*</span></label>
+        <input type="text" name="name" required />
+
+        <label>Email<span style="color: red">*</span></label>
+        <input type="email" name="email" required />
+
+
+        <label>Phone Number<span style="color: red">*</span>`</label>
+        <input type="tel" name="phone" required />
+
+        <div class="checkbox-container">
+          <input type="checkbox" id="terms" name="terms" required />
+          <label for="terms">
+            I have read and accepted the
+            <a href="#termsModal">Terms & Conditions*</a>
+          </label>
+        </div>
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+
+    <div id="termsModal" class="modal">
+      <div class="modal-content">
+        <a href="#" class="close">&times;</a>
+        <h3>Terms & Conditions</h3>
+        <p>
+          1. You agree to provide accurate information.<br />
+          2. Your data will be used according to our privacy policy.<br />
+          3. You must follow all rules and regulations.<br />
+          4. The company reserves the right to update these terms at any time.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
